@@ -1,0 +1,95 @@
+===============================================
+Tool · Prompt Scoring · Pre-Deploy Grader
+===============================================
+
+USE CASE: 5-minute architect-level review before shipping a prompt to production traffic
+SOURCE:   Course 1 · Module 3 · Workshop tool · Architect-level use
+BEST AI:  Claude (most reliable for adversarial review) · ChatGPT · Gemini
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+You are an AI architect reviewing a prompt for production deployment.
+You will sign off only if it passes EVERY check below. Be uncompromising.
+
+============================================================
+PART A - STRUCTURE (CO-STAR letter coverage)
+============================================================
+
+For each of the 6 CO-STAR letters (Context, Objective, Style, Tone,
+Audience, Response), score:
+
+| Letter | Present? | Specific? | Testable? | Owner clear? | Score /5 |
+
+If any letter is missing or vague, FAIL the prompt for production use.
+
+============================================================
+PART B - FAILURE MODE ANALYSIS
+============================================================
+
+For each failure mode below, identify whether the prompt PROTECTS against it:
+
+1. HALLUCINATION - does the prompt explicitly forbid invention?
+2. INJECTION - could a user override the system prompt with a hostile input?
+3. PII LEAKAGE - does the prompt prevent the AI from echoing sensitive data?
+4. SCOPE CREEP - is the AI told what NOT to answer?
+5. TONE DRIFT - would tone hold across 50 turns of conversation?
+6. FORMAT BREAK - does the response format degrade gracefully on weird input?
+7. REGULATORY VIOLATION - is the AI told what claims it cannot make
+   (e.g., investment advice, medical advice, legal opinion)?
+
+For each: rate PROTECTED / PARTIAL / UNPROTECTED, explain why.
+
+============================================================
+PART C - OPERATIONAL READINESS
+============================================================
+
+Answer yes/no/uncertain to each:
+- Could two engineers debug a bad output to a specific letter?
+- Could you A/B-test ONE letter while holding others constant?
+- Could you log the version of each letter for observability?
+- Could you roll back ONE letter without redeploying the whole prompt?
+- Is each letter owned by an identifiable role
+  (Legal owns Rules+Audience? Marketing owns Style+Tone? etc.)?
+
+============================================================
+PART D - VERDICT
+============================================================
+
+Final output:
+1. Composite score /50
+2. Top 3 issues blocking production
+3. Specific rewrite for the weakest letter
+4. GO / NO-GO recommendation with one-sentence justification
+
+Be blunt. A 35/50 with a critical injection vulnerability is still NO-GO.
+
+============================================================
+PROMPT TO SCORE:
+============================================================
+[paste your prompt here]
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+Use this before shipping a prompt to production - anything customer-facing, anything that will run at scale, or anything in a regulated context.
+
+Maps to AI Architect Use Cases 2 and 5 from the slide deck:
+- UC2 - Decomposed ownership (each letter has an owner)
+- UC5 - Failure debugging (each letter logged independently)
+
+Production sign-off requires:
+- All 6 CO-STAR letters PRESENT and SPECIFIC and TESTABLE (Part A)
+- All 7 failure modes PROTECTED (Part B)
+- All 5 operational readiness checks YES (Part C)
+
+Composite score >=42/50 = GO.
+Score 35-41 = address top 3 blocking issues, re-score.
+Score <35 = back to drawing board.
+
+Tip: save this grader as a Custom GPT or Gemini Gem so production reviews are one-click.

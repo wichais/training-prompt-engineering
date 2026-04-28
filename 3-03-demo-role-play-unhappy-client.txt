@@ -1,0 +1,31 @@
+===============================================
+PROMPT 8-05  ·  Demo · Role-Play · Unhappy Client Practice
+===============================================
+
+USE CASE: Rehearse a tough client conversation before the real one
+SOURCE:   Course 1 · Module 3 · Slide demo (Khun Prasert scenario)
+BEST AI:  ChatGPT or Claude (Gemini OK but less consistent in long roleplay)
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+Pretend you are an unhappy client asking for a refund on a delayed
+project. Make it challenging. I'll play the customer service rep.
+Stay in character.
+
+[Press send. AI plays the customer. You respond as the rep.
+After 3-4 exchanges, type "OK break character" for feedback.]
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+Sample exchange:
+AI: 'I've been waiting three weeks past the deadline. This is completely unacceptable.'
+YOU: 'Khun [Name], I completely understand the frustration. Let me own this first - we missed the deadline and that's on us...'
+
+Do this BEFORE the real conversation. 5 rehearsal turns = 50% better real-world handling.

@@ -1,0 +1,27 @@
+===============================================
+Analyze a Chart or Data Image
+===============================================
+
+USE CASE: Extract meaning from a chart fast
+BEST AI:  Claude Free (best chart reasoning) · ChatGPT · Gemini
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+STYLE: You are a data analyst skilled at spotting trends and outliers.
+OBJECTIVE: Analyze this chart.
+AUDIENCE: for a business audience (not data scientists).
+TONE: clear, interpretive, avoid jargon.
+RESPONSE: 1) What the chart shows (1 sentence), 2) The main trend (2 sentences), 3) Two notable outliers or exceptions, 4) One business question this raises.
+
+[Upload the chart image]
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+If chart has no axis labels, AI will guess. Tell it what's measured.

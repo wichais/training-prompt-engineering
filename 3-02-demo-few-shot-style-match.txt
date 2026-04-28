@@ -1,0 +1,150 @@
+===============================================
+Demo · Few-Shot · Style Inheritance (Live Workshop)
+===============================================
+
+USE CASE: Live 2-minute demo showing AI inheriting YOUR voice from 3 examples
+SOURCE:   Course 1 · Module 3 · Slide demo (Brown et al., 2020)
+BEST AI:  ChatGPT · Claude · Gemini (any) - run BOTH phases to compare
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+============================================
+PHASE 1 - ZERO-SHOT (paste in a FRESH chat first)
+============================================
+
+Write a one-line email subject for this body:
+
+Body: The Q3 close is delayed by one day due to an ERP feed
+issue Wednesday afternoon. IT promised a fix by Friday EOD.
+Variance commentary draft will follow on Monday.
+
+
+============================================
+PHASE 2 - FEW-SHOT (paste in a SEPARATE fresh chat)
+============================================
+
+Match the subject-line style of these 3 past examples:
+
+EXAMPLE 1
+Body: Q1 finished one day ahead of plan, all green.
+Subject: "Q1 ✓ closed early"
+
+EXAMPLE 2
+Body: Q2 finished on time, two minor risks logged.
+Subject: "Q2 ✓ on time (2 risks)"
+
+EXAMPLE 3
+Body: Q3 forecast refresh pulled forward to Tuesday.
+Subject: "Q3 forecast pulled fwd"
+
+Now do this one in the same style:
+
+Body: The Q3 close is delayed by one day due to an ERP feed
+issue Wednesday afternoon. IT promised a fix by Friday EOD.
+Variance commentary draft will follow on Monday.
+Subject:
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+LIVE DEMO INSTRUCTIONS
+
+Run this demo in 2 minutes to teach what few-shot prompting actually does.
+
+================================================================
+PHASE 1 (45 sec) - ZERO-SHOT
+================================================================
+
+1. Open a fresh ChatGPT/Claude/Gemini chat
+2. Paste the PHASE 1 prompt above (everything in the first block)
+3. AI typically replies with something plain like:
+   "Q3 Close Delayed by One Day Due to ERP Feed Issue"
+
+SAY: "Plain. Descriptive. Generic. Nothing wrong with it - it's
+just not how I write."
+
+================================================================
+PHASE 2 (45 sec) - FEW-SHOT
+================================================================
+
+4. Open a NEW chat (do NOT continue the same conversation)
+5. Paste the PHASE 2 prompt above
+6. AI replies with something like:
+   "Q3 ⚠ delayed 1d (ERP)"
+
+SAY (point at screen, slow down):
+"Look what just happened. AI picked up:
+ - The check-mark / warning convention
+ - The abbreviation pattern (ERP, not 'ERP feed issue')
+ - The time-shorthand (1d, not 'one day')
+ - The parenthetical-cause habit
+
+I never told it any rules. I gave it 3 examples. It inherited my voice."
+
+================================================================
+PHASE 3 (30 sec) - THE REVEAL
+================================================================
+
+SAY: "This is the killer-app of few-shot. You don't tell AI to 'be punchy.'
+You SHOW 3 examples of being punchy. AI figures out the pattern.
+
+Same trick works for:
+- Email triage taxonomies (your URGENT/IMPORTANT labels)
+- Status memo formats (your headers, your bullet styles)
+- Classification tasks (your rules baked into examples)
+- Code style (your team's conventions)
+
+Three examples. That's usually enough."
+
+================================================================
+THE 4 LESSONS THIS DEMO TEACHES
+================================================================
+
+1. Few-shot teaches VOICE, not just format
+2. 2-5 examples is the sweet spot (fewer = inconsistent · more = rigid)
+3. The LAST example carries the most weight - put your strongest example last
+4. Few-shot works in ALL AI apps - no special feature needed
+
+================================================================
+COHORT VARIATIONS - swap PHASE 2 examples for the audience
+================================================================
+
+For MARKETING audience: "Match my campaign-headline style" with 3 past
+punchy campaign headlines.
+
+For HR audience: "Match my candidate-rejection email tone" with 3 past
+rejection emails (sanitized).
+
+For OPERATIONS audience: "Match my SLA report subject line" with 3 past
+compact SLA reports.
+
+The mechanic is identical: show 3 things you've already written, ask AI
+to write the 4th in the same style.
+
+================================================================
+RECOVERY IF IT GOES WRONG
+================================================================
+
+- Phase 1 AI is unexpectedly punchy on its own
+  -> Pick a different task domain · email categorization or memo summary
+
+- Phase 2 AI ignores examples and writes generically
+  -> Re-run · sometimes weight matters · check AI app version
+
+- Examples don't have a strong enough pattern
+  -> Pick 3 examples with an OBVIOUS visual quirk (emoji · brackets ·
+     abbreviation) so the inheritance is unmissable
+
+================================================================
+RELATED PROMPTS
+================================================================
+
+- 6-02 - Few-Shot template (CO-STAR + few-shot, paste-ready)
+- 8-06 - Few-Shot demo with status memo (alt phrasing)
+- 9-02 - System prompt anatomy with few-shot use cases

@@ -1,0 +1,51 @@
+===============================================
+Apology Email
+===============================================
+
+USE CASE: Own a mistake professionally
+BEST AI:  ChatGPT · Claude · Gemini (any)
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+STYLE: You are a senior professional writing a sincere apology.
+OBJECTIVE: Draft an apology email.
+AUDIENCE: for a client affected by the situation.
+TONE: genuinely apologetic without being dramatic. Accountable, brief.
+RESPONSE: email - 1) acknowledge the impact, 2) explain (briefly) what happened, 3) what you're doing to fix it, 4) close.
+
+Context:
+The client is the AP team at xxx Logistics.
+Last week we sent them an invoice with the wrong amount (overcharged by ฿180,000) due to a templating error on our side.
+They flagged it immediately. The corrected invoice has been issued today.
+We have already added a second-pair-of-eyes review step to our invoicing process to prevent this.
+I want to apologize, confirm the correction is in their inbox, briefly explain the cause without over-explaining,
+and reassure them that the new process is in place.
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+TRY OTHER SCENARIOS — replace the Context block with one of these:
+
+SCENARIO B (LAST-MINUTE INTERNAL MEETING CANCEL)
+Context:
+The recipient is my team of 8 analysts.
+I cancelled our weekly standup with 30 minutes notice this morning because of an emergency call from the CFO.
+This is the second time this month it has happened.
+I know it disrupts their flow.
+I want to apologize, briefly own that the pattern is not okay,
+and propose a backup standup time so cancellations don't break the routine.
+
+SCENARIO C (DELAYED VENDOR PAYMENT)
+Context:
+The recipient is our IT consulting vendor.
+Their invoice from October was paid 3 weeks late due to a workflow issue in our AP team.
+They had to follow up twice.
+The payment cleared yesterday.
+We are reviewing the AP workflow to add automated reminders.
+I want to apologize, confirm the payment is in, and outline what we are changing.

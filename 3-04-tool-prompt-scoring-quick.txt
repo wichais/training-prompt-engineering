@@ -1,0 +1,50 @@
+===============================================
+Tool · Prompt Scoring · Quick Grader
+===============================================
+
+USE CASE: 30-second sanity check on a draft prompt before using it
+SOURCE:   Course 1 · Module 3 · Workshop tool (LLM-as-Judge, Zheng et al., 2023)
+BEST AI:  Claude (best critical analysis) · ChatGPT · Gemini
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+You are a strict prompt critic. Be blunt. No praise-filler.
+
+Score the prompt below on 4 criteria, 1-5 each:
+1. Specificity - is the role, audience, and output clear?
+2. Constraint clarity - are rules and forbidden behaviors explicit?
+3. Output testability - could two reviewers agree the output passes/fails?
+4. Robustness - will it hold up across realistic input variations?
+
+Return:
+| Criterion | Score | Reason |
+|---|---|---|
+
+Then identify the SINGLE weakest line and rewrite it.
+
+Total /20. Below 16 = rewrite the weakest line and re-score.
+
+PROMPT TO SCORE:
+[paste your prompt here]
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+Use for daily iteration on draft prompts (30 sec feedback loop).
+
+How to use:
+1. Write your CO-STAR prompt
+2. Open a fresh chat
+3. Paste this grader
+4. Replace the bracket with your prompt
+5. Send
+
+Run 3 times in a row, rewriting the weakest line each pass. By round 3, score is usually 18-20/20.
+
+Score >=16 = ship it for personal use. For Recipe Book / Custom GPT, run the Deep Grader (9-03). For production, run the Pre-Deploy Grader (9-04).

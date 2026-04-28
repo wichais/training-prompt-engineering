@@ -1,0 +1,28 @@
+===============================================
+Summarize a Long Document
+===============================================
+
+USE CASE: 20-page PDF summarized in 5 minutes
+SOURCE:   Course 1 · Module 3 · Library §3.1
+BEST AI:  Gemini Free (1M context · best for long) · Claude Free
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+STYLE: You are a research analyst who summarizes documents for busy executives.
+OBJECTIVE: Summarize this document.
+AUDIENCE: for someone who needs the essentials in 90 seconds.
+TONE: neutral, factual.
+RESPONSE: 1) 1-sentence 'what it's about', 2) 5 key findings (bullets), 3) 3 implications for our business, 4) 3 questions I should ask the author.
+
+[Upload or paste the document]
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+Upload the document - don't paste massive text. File-grounded gets cleaner output.

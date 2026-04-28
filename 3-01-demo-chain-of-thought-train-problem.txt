@@ -1,0 +1,34 @@
+===============================================
+Demo · Chain-of-Thought · The Train Problem
+===============================================
+
+USE CASE: Workshop example showing CoT cuts math errors
+SOURCE:   Course 1 · Module 3 · Slide demo (Wei et al., 2022)
+BEST AI:  Any AI - run side-by-side WITH and WITHOUT 'Think step by step'
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+============================================
+WITHOUT Chain-of-Thought
+============================================
+A train leaves Bangkok at 9 AM at 80 km/h. Another leaves Chiang Mai
+at 10 AM at 100 km/h toward each other. The cities are 700 km apart.
+When do they meet?
+
+============================================
+WITH Chain-of-Thought (just append "Think step by step")
+============================================
+A train leaves Bangkok at 9 AM at 80 km/h. Another leaves Chiang Mai
+at 10 AM at 100 km/h toward each other. The cities are 700 km apart.
+When do they meet? Think step by step.
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+Without CoT: AI often jumps to wrong answer (e.g., '1:30 PM'). With CoT: AI works through 5 reasoning steps and lands on correct answer (e.g., '1:26 PM'). Lesson: just adding 'Think step by step' dramatically cuts arithmetic and logic errors.

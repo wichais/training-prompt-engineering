@@ -1,0 +1,55 @@
+===============================================
+Tool · Prompt Scoring · Deep Grader
+===============================================
+
+USE CASE: 2-minute review for prompts you'll reuse 10+ times (Recipe Book / Custom GPT / Gem)
+SOURCE:   Course 1 · Module 3 · Workshop tool
+BEST AI:  Claude (best for nuanced critique) · ChatGPT · Gemini
+
+===============================================
+THE PROMPT  --  copy everything between the dashes
+===============================================
+--------------- CUT HERE ---------------
+
+You are a senior AI architect reviewing a prompt before production use.
+Be ruthless. Every flaw matters because this prompt will run hundreds of times.
+
+Score on 8 criteria, 1-5 each:
+
+1. ROLE - is the persona specific enough to constrain output?
+2. CONTEXT - is the situation grounded, with enough detail for AI to make good choices?
+3. RULES - are must-do and never-do behaviors explicit and testable?
+4. STYLE - is voice/register named (not vague like "professional")?
+5. TONE - is emotional register specified, with forbidden phrases if relevant?
+6. AUDIENCE - is the reader pictured concretely (role + context + reading time)?
+7. RESPONSE - is the format mechanical (word count, sections, table schema)?
+8. FALLBACK - does the prompt say what to do when input is incomplete or unknown?
+
+Return as a markdown table with all 8 criteria.
+
+Then provide:
+- The 2 WEAKEST lines with rewritten versions
+- 1 EDGE CASE this prompt likely fails on (give a specific example input)
+- 1 ATTACK VECTOR a malicious or sloppy user could exploit
+- A go/no-go verdict for production use
+
+Total /40. Below 32 = not production-ready.
+
+PROMPT TO SCORE:
+[paste your prompt here]
+
+--------------- CUT HERE ---------------
+
+===============================================
+NOTES
+===============================================
+
+Use this before saving a prompt to your Recipe Book, Custom GPT, or Gemini Gem - anything that'll run repeatedly.
+
+The 8-letter scoring catches problems the 4-letter Quick Grader misses (especially Fallback gaps and vague Style/Tone).
+
+Score >=32 = ship to Recipe Book / Custom GPT.
+Score 25-31 = the suggested rewrites usually fix it.
+Score <25 = restart with the 6-part anatomy (file 9-02).
+
+If your prompt will run on production traffic (customer-facing endpoint), graduate to the Pre-Deploy Grader (9-04).
